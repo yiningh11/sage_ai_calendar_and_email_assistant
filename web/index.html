@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sage</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">✿</span>
+      <div>
+        <h1>Sage <span class="h1sub" id="userLabel">· your assistant</span></h1>
+        <p class="sub">Prototype · simulated data only</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="bottomnav" aria-label="Main navigation">
+    <div class="tabs" role="tablist" aria-label="Main navigation">
+      <button role="tab" data-tab="today" aria-selected="true" aria-controls="tab-today" id="nav-today"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18m-13 4h3m2 0h3"/></svg><span>Today</span></button>
+      <button role="tab" data-tab="inbox" aria-selected="false" aria-controls="tab-inbox" id="nav-inbox"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16l2 12v4H2v-4L4 4Z"/><path d="M2 16h6l2 3h4l2-3h6"/></svg><span>Inbox</span></button>
+      <button role="tab" data-tab="followups" aria-selected="false" aria-controls="tab-followups" id="nav-followups"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Follow-ups</span></button>
+      <button role="tab" data-tab="chat" aria-selected="false" aria-controls="tab-chat" id="nav-chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11a8 8 0 0 1-8 8H7l-5 3 2-6a8 8 0 0 1-1-4 8 8 0 0 1 8-8h2a8 8 0 0 1 8 7Z"/><path d="M8 11h8m-8 4h5"/></svg><span>Ask Sage</span></button>
+    </div>
+  </nav>
+
+  <main>
+    <div id="aiBanner" class="card warn" hidden>
+      AI features are switched off on this server (no API key). Schedule, inbox, and privacy still work.
+    </div>
+
+    <!-- TODAY -->
+    <section id="tab-today" class="tab" role="tabpanel" aria-labelledby="nav-today">
+      <div class="briefing card" id="briefing">Loading your day…</div>
+      <div id="pending"></div>
+
+      <div class="calhead">
+        <div class="calhead-title">
+          <h2 id="dayTitle" tabindex="-1">Today</h2>
+          <p id="daySub" class="calhead-sub"></p>
+        </div>
+        <div class="calhead-actions">
+          <button type="button" class="todaybtn" id="goToday" hidden>Today</button>
+          <div class="viewtoggle" id="calView" role="group" aria-label="Calendar view">
+            <button type="button" data-view="day" aria-pressed="true">Day</button>
+            <button type="button" data-view="week" aria-pressed="false">Week</button>
+            <button type="button" data-view="month" aria-pressed="false">Month</button>
+          </div>
+          <label class="viewselect"><span class="visually-hidden">Calendar view</span>
+            <select id="calViewSelect">
+              <option value="day">Day</option>
+              <option value="week">Week</option>
+              <option value="month">Month</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="datestrip" id="dateStrip" role="listbox" aria-orientation="horizontal" aria-label="Choose a date"></div>
+      <div class="periodnav" id="periodNav" hidden>
+        <button class="ghost" id="prevDay" aria-label="Previous week">‹</button>
+        <h3 id="periodLabel" aria-live="polite"></h3>
+        <button class="ghost" id="nextDay" aria-label="Next week">›</button>
+      </div>
+      <div class="legend" id="legend" role="list" aria-label="Calendar color key"></div>
+      <div id="dayView">
+        <div id="conflicts"></div>
+        <div id="allDay"></div>
+        <p class="agenda-done" id="agendaNote" role="status" hidden>No more events today.</p>
+        <div id="timeline"></div>
+      </div>
+      <div id="week" hidden></div>
+      <div id="month" hidden></div>
+    </section>
+
+    <!-- INBOX -->
+    <section id="tab-inbox" class="tab" role="tabpanel" aria-labelledby="nav-inbox" hidden>
+      <div class="inbox-heading"><h2>Your inbox</h2><p class="muted">Choose what needs your attention.</p>
+        <p class="muted" id="inboxSource" hidden>Read from Gmail (read-only, newest 200, refreshed every 2 minutes). The calendars are still the simulated demo calendars.</p></div>
+      <div class="inbox-controls">
+        <label class="search-label" for="inboxSearch">Search emails</label>
+        <div class="inbox-search"><input type="search" id="inboxSearch" placeholder="Search sender or subject" autocomplete="off"><button class="secondary" id="clearInboxSearch" hidden>Clear</button></div>
+        <div class="inbox-filters" id="inboxFilters" role="group" aria-label="Filter emails"></div>
+      </div>
+      <div id="sortBox"></div>
+      <p id="inboxResults" class="inbox-results" role="status" aria-live="polite"></p>
+      <div id="inbox"></div>
+    </section>
+
+    <!-- EMAIL DETAIL -->
+    <section id="tab-email" class="tab" hidden>
+      <button class="ghost back" id="backToInbox">‹ Back to inbox</button>
+      <article class="card" id="emailDetail"></article>
+      <div id="emailTools" aria-live="polite"></div>
+      <div id="emailOriginal"></div>
+    </section>
+
+    <!-- FOLLOW-UPS -->
+    <section id="tab-followups" class="tab" role="tabpanel" aria-labelledby="nav-followups" hidden>
+      <div class="page-heading"><h2>Follow-ups</h2><p>Keep track of replies and reminders.</p></div>
+      <h3 class="section-title">I need to reply</h3>
+      <ul class="list" id="needReply"></ul>
+      <h3 class="section-title">Waiting for a response</h3>
+      <ul class="list" id="waiting"></ul>
+    </section>
+
+    <!-- CHAT -->
+    <section id="tab-chat" class="tab" role="tabpanel" aria-labelledby="nav-chat" hidden>
+      <div class="page-heading"><h2>Ask Sage</h2><p>A little help with your day.</p></div>
+      <div id="chatLog" class="chatlog" role="log" aria-live="polite">
+        <div class="bubble bot">Hi<span class="user-name"></span>, I'm Sage. Ask me about your day, your email, or finding time. I link every answer to the records it came from, and I only draft; you approve.</div>
+      </div>
+      <div class="chips" id="chatChips">
+        <button class="chip">Brief me on the rest of my day, conflicts, and follow-ups</button>
+        <button class="chip">What needs my attention?</button>
+        <button class="chip">Find 30 minutes tomorrow afternoon</button>
+        <button class="chip">Do I have any conflicts this week?</button>
+      </div>
+      <p class="photonote" id="photoNote">Have a paper schedule? Tap the camera to add a photo. Sage reads only the
+        dates and times, but the photo itself goes to the AI, so leave client names out of the picture.</p>
+      <form id="chatForm" class="chatform">
+        <button class="secondary photobtn" type="button" id="photoBtn" aria-label="Add a photo of a paper schedule" title="Add a photo of a paper schedule"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4Z"/><circle cx="12" cy="13" r="3.5"/></svg></button>
+        <input id="photoInput" type="file" accept="image/*" hidden>
+        <input id="chatInput" autocomplete="off" placeholder="Ask Sage…" aria-label="Message Sage">
+        <button class="primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <dialog class="event-sheet" id="eventSheet" aria-labelledby="sheetTitle"></dialog>
+
+  <footer>Sage only suggests. Nothing is sent or booked until you tap Approve. Sending is simulated in this prototype.</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

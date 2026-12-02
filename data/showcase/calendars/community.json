@@ -1,0 +1,200 @@
+{
+  "calendar": "community",
+  "timezone": "America/New_York",
+  "events": [
+    {
+      "id": "co-001",
+      "uid": "co-001@community.example.com",
+      "title": "Garden board call",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-15T16:00:00-04:00",
+      "end": "2027-03-15T17:00:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-002",
+      "uid": "co-002@community.example.com",
+      "title": "Coffee with Ines",
+      "all_day": false,
+      "location": "",
+      "attendees": [
+        "Ines"
+      ],
+      "description": "",
+      "start": "2027-03-15T17:00:00-04:00",
+      "end": "2027-03-15T17:45:00-04:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "co-003",
+      "uid": "co-003@community.example.com",
+      "title": "Planning sync",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-15T18:00:00-04:00",
+      "end": "2027-03-15T18:45:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-004",
+      "uid": "roster-check-0315@example.org",
+      "title": "Volunteer roster check",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-15T19:00:00-04:00",
+      "end": "2027-03-15T19:30:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-005",
+      "uid": "co-005@community.example.com",
+      "title": "Grant call",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-17T10:45:00-04:00",
+      "end": "2027-03-17T11:15:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-006",
+      "uid": "co-006@community.example.com",
+      "title": "Volunteer orientation",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-18T13:30:00-04:00",
+      "end": "2027-03-18T14:30:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-007",
+      "uid": "co-007@community.example.com",
+      "title": "Seed swap",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-13T10:00:00-05:00",
+      "end": "2027-03-13T12:00:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-008",
+      "uid": "co-008@community.example.com",
+      "title": "New Year's Eve volunteer shift",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2026-12-31T22:30:00-05:00",
+      "end": "2027-01-01T00:30:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-009",
+      "uid": "co-009@community.example.com",
+      "title": "Plot walk-through",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-02T09:00:00-05:00",
+      "end": "2027-03-02T09:45:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-010",
+      "uid": "co-010@community.example.com",
+      "title": "Tool shed inventory",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-03T15:00:00-05:00",
+      "end": "2027-03-03T15:30:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-011",
+      "uid": "co-011@community.example.com",
+      "title": "Tool shed inventory",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-04T09:00:00-05:00",
+      "end": "2027-03-04T09:30:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-012",
+      "uid": "co-012@community.example.com",
+      "title": "Plot walk-through",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-05T11:00:00-05:00",
+      "end": "2027-03-05T12:00:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-013",
+      "uid": "co-013@community.example.com",
+      "title": "Tool shed inventory",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-11T15:00:00-05:00",
+      "end": "2027-03-11T16:00:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-014",
+      "uid": "co-014@community.example.com",
+      "title": "Plot walk-through",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-24T16:00:00-04:00",
+      "end": "2027-03-24T16:30:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-015",
+      "uid": "co-015@community.example.com",
+      "title": "Tool shed inventory",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-26T11:00:00-04:00",
+      "end": "2027-03-26T12:00:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-016",
+      "uid": "co-016@community.example.com",
+      "title": "Tool shed inventory",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-29T08:00:00-04:00",
+      "end": "2027-03-29T08:45:00-04:00",
+      "status": "confirmed"
+    }
+  ]
+}

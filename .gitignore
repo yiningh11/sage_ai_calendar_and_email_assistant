@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/state/
+*.tmp
+
+# Local credentials and generated AI responses (keep the shared triage fixture).
+.env.*
+!.env.example
+data/cache/*.json
+!data/cache/triage.json

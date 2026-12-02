@@ -1,0 +1,12 @@
+{
+  "sent": [
+    {
+      "id": "s001",
+      "to": "orders@printshop.example.com",
+      "subject": "Quote for issue #12 printing",
+      "sent_at": "2027-03-08T16:00:00-05:00",
+      "body": "Hello, can you send a quote for 200 copies of issue #12? Thanks, Jordan",
+      "replied": false
+    }
+  ]
+}

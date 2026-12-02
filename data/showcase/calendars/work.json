@@ -1,0 +1,190 @@
+{
+  "calendar": "work",
+  "timezone": "America/New_York",
+  "events": [
+    {
+      "id": "wo-001",
+      "uid": "wo-001@work.example.com",
+      "title": "Ops standup",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-15T09:00:00-04:00",
+      "end": "2027-03-15T09:30:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-002",
+      "uid": "wo-002@work.example.com",
+      "title": "Vendor review: Northwind Supplies",
+      "all_day": false,
+      "location": "",
+      "attendees": [
+        "Riley"
+      ],
+      "description": "",
+      "start": "2027-03-15T12:30:00-04:00",
+      "end": "2027-03-15T13:30:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-003",
+      "uid": "wo-003@work.example.com",
+      "title": "Budget planning",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-15T14:00:00-04:00",
+      "end": "2027-03-15T15:00:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-004",
+      "uid": "roster-check-0315@example.org",
+      "title": "Volunteer roster check",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-15T19:00:00-04:00",
+      "end": "2027-03-15T19:30:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-006",
+      "uid": "wo-006@work.example.com",
+      "title": "1:1 with Morgan",
+      "all_day": false,
+      "location": "",
+      "attendees": [
+        "Morgan"
+      ],
+      "description": "",
+      "start": "2027-03-16T11:00:00-04:00",
+      "end": "2027-03-16T11:30:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-007",
+      "uid": "wo-007@work.example.com",
+      "title": "Quarterly review",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-17T10:00:00-04:00",
+      "end": "2027-03-17T11:00:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-008",
+      "uid": "wo-008@work.example.com",
+      "title": "Hiring panel",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-18T13:00:00-04:00",
+      "end": "2027-03-18T14:00:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-009",
+      "uid": "wo-009@work.example.com",
+      "title": "Overnight system migration",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-14T01:00:00-05:00",
+      "end": "2027-03-14T04:00:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-010",
+      "uid": "wo-010@work.example.com",
+      "title": "Month-end close",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-02-28T23:00:00-05:00",
+      "end": "2027-03-01T01:00:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-011",
+      "uid": "wo-011@work.example.com",
+      "title": "Supplier onboarding",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-10T15:00:00-05:00",
+      "end": "2027-03-10T16:00:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-012",
+      "uid": "wo-012@work.example.com",
+      "title": "Inventory check",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-08T11:00:00-05:00",
+      "end": "2027-03-08T11:45:00-05:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-013",
+      "uid": "wo-013@work.example.com",
+      "title": "Team check-in",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-25T16:00:00-04:00",
+      "end": "2027-03-25T16:45:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-014",
+      "uid": "wo-014@work.example.com",
+      "title": "Focus block",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-29T13:00:00-04:00",
+      "end": "2027-03-29T13:45:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-015",
+      "uid": "wo-015@work.example.com",
+      "title": "Team check-in",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-30T11:00:00-04:00",
+      "end": "2027-03-30T12:00:00-04:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wo-016",
+      "uid": "wo-016@work.example.com",
+      "title": "Inventory check",
+      "all_day": false,
+      "location": "",
+      "attendees": [],
+      "description": "",
+      "start": "2027-03-31T08:00:00-04:00",
+      "end": "2027-03-31T08:45:00-04:00",
+      "status": "confirmed"
+    }
+  ]
+}
